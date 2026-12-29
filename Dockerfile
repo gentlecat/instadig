@@ -1,4 +1,4 @@
-FROM rust:trixie@sha256:d8efef4176c256ac3b3a94cb964ce570e37906df5a818b4e8a0993a886b5932f AS builder
+FROM rust:trixie@sha256:6b610a3d7898d4531aee71ec90b7ac072f128c323e5719af8ff8a97fd1fbe663 AS builder
 WORKDIR /usr/src/instadig
 COPY . .
 RUN cargo install --path .
